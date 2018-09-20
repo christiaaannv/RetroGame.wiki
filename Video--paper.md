@@ -49,24 +49,24 @@ Game:
                LOGIC          /                       \       GRAPHICS 
                     /                                              \
                    \/                                              \/
-1   Basic Order Architecture                              1 Basic Art (background, figther, Menu)
+first)   Basic Order Architecture                              first) Basic Art (background, figther, Menu)
     (Draw,User input, Update)                                       |
                     |                                               \/
-                    \/                                    2 Implementation of all elements in the gameplay 
-2   Character Movement func.                                       |
+                    \/                                    second) Implementation of all elements in the gameplay 
+second)   Character Movement func.                                       |
         (punch, kicks)                                              \/
-    Input from user handlers                             3 connecting fighter graphics with logic
+    Input from user handlers                             three) connecting fighter graphics with logic
                     |                                        (aka connecting all logic)
                     \/                                              |
-3   AI for fighter                                                 |
+three)  AI for fighter                                                 |
     Games Flags (health,reactions,etc.)                            |
     sounds effects                                                 |
                     |                                               |
                     \/                                              |
-4   lose/win conditions                                            |
+quatro)   lose/win conditions                                            |
     Health bar Decrease                                            |
                     |                                               |
                     \/                                              |
-5   More behaviors                                                 \/
-    Addition game affects                                 4 Improving and adding graphics
+cinco)   More behaviors                                                 \/
+    Addition game affects                                 quatro) Improving and adding graphics
 
