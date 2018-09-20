@@ -1,4 +1,12 @@
 # RetroGame wiki!
+***
+
+# Game: Street Fighter V (2016) 
+# Adstraction elements of the game: 
+
+
+
+
 *** 
 ## Must: 
 * Background,
