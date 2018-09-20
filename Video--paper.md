@@ -2,11 +2,19 @@
 ***
 Game: 
 # Street Fighter V (2016) 
-# Adstraction elements of the game: 
+# Abstraction elements of the game: 
+***
+* remove diversity of fighters looks (aka Art)  
+* remove jumping, grabbing, and combo moves, and powerups
+* 3D graphics
+* multiple maps 
+* Complex fighting combinations & movements
+* remove the complexity of background and moves 
+* Reduce the number of buttons used for gameplay
+* Story plot 
 
 
-
-
+#Goals
 *** 
 ## Must: 
 * Background,
@@ -26,6 +34,8 @@ Game:
 * (Extra Sound Effects),
 * Incremental Fighting level,
 * Reaction Movements (basic - Few) 
+* Timer,
+
 ## Extra: 
 * Life recovery / Fight 
 * Transition of figthers 
