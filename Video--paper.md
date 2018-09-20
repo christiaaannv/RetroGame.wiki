@@ -14,7 +14,7 @@ Game:
 * Story plot 
 
 
-#Goals
+# Goals
 *** 
 ## Must: 
 * Background,
