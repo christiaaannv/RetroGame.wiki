@@ -44,11 +44,29 @@ Game:
 
 # Development Plan 
 ***
-### 1
-* Creation of Character, background, life bar, etc (basic art components) 
-* Create and implement the main game basic order architecture (loop, functions, etc...) 
+                                        Start
+                                       /     \
+               LOGIC          /                       \       GRAPHICS 
+                    /                                              \
+                   \/                                              \/
+1. -Basic Order Architecture                              1. Basic Art (background, figther, Menu)
+    (Draw,User input, Update)                                       |
+                    |                                               \/
+                    \/                                    2. Implementation of all elements in the gameplay 
+2. - Character Movement func.                                       |
+        (punch, kicks)                                              \/
+   - Input from user handlers                             3. connecting fighter graphics with logic
+                    |                                        (aka connecting all logic)
+                    \/                                              |
+3. - AI for fighter                                                 |
+   - Games Flags (health,reactions,etc.)                            |
+   - sounds effects                                                 |
+                    |                                               |
+                    \/                                              |
+4. - lose/win conditions                                            |
+   - Health bar Decrease                                            |
+                    |                                               |
+                    \/                                              |
+5. - More behaviors                                                 \/
+   - Addition game affects                                 4. Improving and adding graphics
 
-### 2 
-* 
-* Placing all elements in the screen, at the proper order following the basic order architecture created
-* 
