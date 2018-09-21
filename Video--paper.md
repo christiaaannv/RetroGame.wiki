@@ -45,7 +45,7 @@ Game:
                                        /     \
                LOGIC          /                       \       GRAPHICS 
                     /                                              \
-                   \/                                              \/
+                   \                                              
 first)   Basic Order Architecture                              first) Basic Art (background, fighter, Menu)
     (Draw,User input, Update)                                       |
                     |                                               \/
