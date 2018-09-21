@@ -43,10 +43,9 @@ Game:
 ***
                                         Start
                                        /     \
-               LOGIC          /                       \       GRAPHICS 
-                    /                                              \
-                                                     
-first)   Basic Order Architecture                              first) Basic Art (background, fighter, Menu)
+               LOGIC                                           GRAPHICS 
+                 /                                                \                                                     
+     Basic Order Architecture                              Basic Art (background, fighter, Menu)
     (Draw,User input, Update)                                       |
                     |                                               \/
                     \/                                    second) Implementation of all elements in the gameplay 
