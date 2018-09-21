@@ -41,28 +41,22 @@ Game:
 
 # Development Plan 
 ***
-                                        Start
-                                       /     \
-               LOGIC                                           GRAPHICS 
-                 /                                                \                                                     
-     Basic Order Architecture                              Basic Art (background, fighter, Menu)
-    (Draw,User input, Update)                                       |
-                    |                                               \/
-                    \/                                    second) Implementation of all elements in the gameplay 
-second)   Character Movement func.                                       |
-        (punch, kicks)                                              \/
-    Input from user handlers                             three) connecting fighter graphics with logic
-                    |                                        (aka connecting all logic)
-                    \/                                              |
-three)  AI for fighter                                                 |
-    Games Flags (health,reactions,etc.)                            |
-    sounds effects                                                 |
-                    |                                               |
-                    \/                                              |
-quatro)   lose/win conditions                                            |
-    Health bar Decrease                                            |
-                    |                                               |
-                    \/                                              |
-cinco)   More behaviors                                                 \/
-    Addition game affects                                 quatro) Improving and adding graphics
+                                    Start
+                                   /     \
+           LOGIC                                            GRAPHICS 
+             |                                                 |                                                     
+     Basic Gameplay Loop                 Basic Art (background, fighter, menu, health bar)
+    (Draw, Input, Update)                                      |
+              |                                                |
+              |                                                |
+ Character movement functionality             connecting fighter graphics with logic
+      (punches, kicks)                    (input for punch initiates graphic sequence)      
+    Gather input from user                                     |
+              |                                                |
+        Opponent AI                                            |
+ Games State Implementation                                    |
+(sound effects, health, lose/win conditions)                   |
+              |                                                |
+  Implementing additional behaviors                            |
+  Additional game logic and effects             Improving and adding to graphics
 
