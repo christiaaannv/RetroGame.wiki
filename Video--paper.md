@@ -2,16 +2,14 @@
 ***
 Game: 
 # Street Fighter V (2016) 
-# Abstraction elements of the game: 
+# Elements we plan to abstract away: 
 ***
-* remove diversity of fighters looks (aka Art)  
-* remove jumping, grabbing, and combo moves, and powerups
+* The diversity of fighters looks (aka Art)  
 * 3D graphics
-* multiple maps 
-* Complex fighting combinations & movements
-* remove the complexity of background and moves 
-* Reduce the number of buttons used for gameplay
-* Story plot 
+* Complex fighting combinations & movements including jumping, grabbing, and combo moves
+* The complexity of background environments 
+* The complexity of input combinations and controls
+* The story line such that it will be very limited or non-existent
 
 
 # Goals
