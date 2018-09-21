@@ -14,19 +14,19 @@ Game:
 
 # Goals
 *** 
-## Must: 
-* Background,
+## Must Have: 
+* Background environment and setting,
 * Life bar,
-* 2x figthers,
+* 2x fighters,
 * 1x Punch Move, 
 * 1x Block Move,
-* 2x Sounds effect (Block/succesful punch), 
+* 2x Sounds effects (block/successful punch), 
 * Losing/Winning Screen,
-* Menu/Land Page,
-* Basic Fighter AI,
+* Start Menu,
+* Basic Enemy Fighter AI,
 
 ## Nice to have:
-* 10x Fighters,
+* 5+ Fighter choices,
 * (Extra Fighting moves),
 * Character Moves (Left <-> Right),
 * (Extra Sound Effects),
