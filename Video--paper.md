@@ -26,19 +26,18 @@ Game:
 * Basic Enemy Fighter AI,
 
 ## Nice to have:
-* 5+ Fighter choices,
-* (Extra Fighting moves),
-* Character Moves (Left <-> Right),
-* (Extra Sound Effects),
-* Incremental Fighting level,
-* Reaction Movements (basic - Few) 
-* Timer,
+* 5+ Fighter choices with moves unique to them
+* Character movement (Left <-> Right)
+* Additional Sound Effects
+* Incremental opponent difficulty
+* Basic reactionary movements (knocked back when punched)  
+* Timer
 
 ## Extra: 
-* Life recovery / Fight 
-* Transition of figthers 
-* Full functional Fighter AI 
-* Reaction Movements (Advance - More) 
+* Life recovery per fight won 
+* Transition of fighters 
+* More complex opponent AI 
+* Advanced reactionary movements (fall down)
 
 # Development Plan 
 ***
@@ -47,7 +46,7 @@ Game:
                LOGIC          /                       \       GRAPHICS 
                     /                                              \
                    \/                                              \/
-first)   Basic Order Architecture                              first) Basic Art (background, figther, Menu)
+first)   Basic Order Architecture                              first) Basic Art (background, fighter, Menu)
     (Draw,User input, Update)                                       |
                     |                                               \/
                     \/                                    second) Implementation of all elements in the gameplay 
