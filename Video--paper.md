@@ -28,6 +28,7 @@ Game:
 ## Nice to have:
 * 5+ Fighter choices with moves unique to them
 * Character movement (Left <-> Right)
+* Additional Attacks (High punch, mid punch, low kick)
 * Additional Sound Effects
 * Incremental opponent difficulty
 * Basic reactionary movements (knocked back when punched)  
@@ -37,7 +38,10 @@ Game:
 * Life recovery per fight won 
 * Transition of fighters 
 * More complex opponent AI 
-* Advanced reactionary movements (fall down)   
+* Advanced reactionary movements (fall down)
+* Attack specific Blocks (High block, mid block, low block)
+* Throw action to counter blocks
+* Different damage output depending on attack  
 
 
 # Development Plan 
