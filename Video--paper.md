@@ -6,6 +6,7 @@ Game:
 ***
 * The complexity of character art
 * The complexity of background environments
+* The complexity of sounds and music
 * 3D graphics
 * Complex fighting combinations & movements including jumping, grabbing, and combo moves (at least for the baseline)
 * The complexity of input combinations and controls
