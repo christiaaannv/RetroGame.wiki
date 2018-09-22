@@ -63,7 +63,7 @@ GRAPHICS
 
 
 
-# Script/Summary
+# Summary
 ***
 
 At a minimum, we plan to design at least one background environment in which combat will take place. We hope to create relatively large characters who engage in combat with one another, one of which is player controlled. The user will be able to win and lose matches and the combat screen will provide health indicators and other relevant game state information. The environment and character art, as well as its animation, will be simple to begin with and will be improved as time permits. We hope to incorporate sound effects that cue on successful strikes and blocks and play a simple background music track at the same time. At minimum, the users will have the ability to punch and block with their character and will most likely be able to move horizontally within the environment. As we near completion of these minimal criteria, we will attempt to add features that enrich the experience. These include, but are not limited to, improved environment and character art, additional combat moves (kick, duck, jump), increasing levels of AI difficulty, and progression through difficulty levels, automatic character reactions to being struck or blocking, and improved animation of character movements.
