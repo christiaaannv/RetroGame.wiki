@@ -12,7 +12,6 @@ Game:
 * The complexity of input combinations and controls
 * The story line such that it will be very limited or non-existent
 
-
 # Goals
 *** 
 ## Must Have: 
@@ -65,6 +64,30 @@ GRAPHICS
 * Basic Art (background, fighter, menu, health bar, fighting stance graphics, etc)       
 * Linking of character and environment graphics with game state and logic (input for punch initiates graphic sequence)      
 * Improving and adding to graphic design (make background, character, movement, etc. look better)
+
+
+
+SOUND
+* No/Basic Background music
+* Basic sound effects for successful blocks and hits
+
+
+
+GAMEPLAY
+* Human player versus computer AI
+* Round win condition - get opponent to 0 health
+* Game win condition - Beat all opponents consecutively 
+
+
+
+Interface
+* One button to punch, one button to block
+* No movement (initially)
+* Extra implementation:
+    - left and right buttons to move
+    - up and hit/block button to hit/block high
+    - down and hit/block button to hit/block low
+
 
 
 
