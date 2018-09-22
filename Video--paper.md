@@ -42,14 +42,6 @@ Game:
 # Development Plan 
 ***
 
-GRAPHICS
-
-Basic Art (background, fighter, menu, health bar, fighting stance graphics, etc)       
-Linking of character and environment graphics with game state and logic (input for punch initiates graphic sequence)      
-Improving and adding to graphic design (make background, character, movement, etc. look better)
-
-
- 
 LOGIC:
 
 * Basic Game Framework (Draw, Process Input, Update) Loop
@@ -61,5 +53,11 @@ LOGIC:
 * Additional game logic and effects (Improve AI, Enrich Experience) 
 
 
+
+GRAPHICS
+
+* Basic Art (background, fighter, menu, health bar, fighting stance graphics, etc)       
+* Linking of character and environment graphics with game state and logic (input for punch initiates graphic sequence)      
+* Improving and adding to graphic design (make background, character, movement, etc. look better)
 
 
