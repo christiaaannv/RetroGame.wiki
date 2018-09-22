@@ -41,21 +41,25 @@ Game:
 
 # Development Plan 
 ***
-                                    Start
-                                   /     \
-           LOGIC                                            GRAPHICS 
-             |                                                 |                                                     
-     Basic Gameplay Loop                 Basic Art (background, fighter, menu, health bar,
-    (Draw, Input, Update)                         fighting stance graphics, etc)       
-              |                                                |
- Character movement functionality             connecting fighter graphics with logic
-      (punches, kicks)                    (input for punch initiates graphic sequence)      
-    Gather input from user                                     |
-              |                                                |
-        Opponent AI                                            |
- Games State Implementation                                    |
-(sound effects, health, lose/win conditions)                   |
-              |                                                |
-  Implementing additional behaviors                            |
-  Additional game logic and effects             Improving and adding to graphics
+
+GRAPHICS
+
+Basic Art (background, fighter, menu, health bar, fighting stance graphics, etc)       
+Linking of character and environment graphics with game state and logic (input for punch initiates graphic sequence)      
+Improving and adding to graphic design (make background, character, movement, etc. look better)
+
+
+ 
+LOGIC:
+
+* Basic Game Framework (Draw, Process Input, Update) Loop
+* Game State Implementation (Health, Win/Lose Conditions, Character Stance, etc.)
+* Connect character and environment graphics to game state/logic (change/draw scene with respect to changing game state)      
+* User input and corresponding changes to game state
+* Opponent AI
+* Additional behaviors (Ducking, Left/Right Movement, Kicking, others)
+* Additional game logic and effects (Improve AI, Enrich Experience) 
+
+
+
 
