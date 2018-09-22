@@ -80,7 +80,7 @@ GAMEPLAY
 
 
 
-Interface
+INTERFACE
 * One button to punch, one button to block
 * No movement (initially)
 * Extra implementation:
