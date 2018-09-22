@@ -4,10 +4,10 @@ Game:
 # Street Fighter V (2016) 
 # Elements we plan to abstract away: 
 ***
-* The diversity of fighters looks (aka Art)  
+* The complexity of character art
+* The complexity of background environments
 * 3D graphics
-* Complex fighting combinations & movements including jumping, grabbing, and combo moves
-* The complexity of background environments 
+* Complex fighting combinations & movements including jumping, grabbing, and combo moves (at least for the baseline)
 * The complexity of input combinations and controls
 * The story line such that it will be very limited or non-existent
 
@@ -37,7 +37,8 @@ Game:
 * Life recovery per fight won 
 * Transition of fighters 
 * More complex opponent AI 
-* Advanced reactionary movements (fall down)
+* Advanced reactionary movements (fall down)   
+
 
 # Development Plan 
 ***
@@ -60,4 +61,7 @@ GRAPHICS
 * Linking of character and environment graphics with game state and logic (input for punch initiates graphic sequence)      
 * Improving and adding to graphic design (make background, character, movement, etc. look better)
 
+
+
+At a minimum, we plan to design at least one background environment in which combat will take place. We hope to create relatively large characters who engage in combat with one another, one of which is player controlled. The environment and character art will be simple to begin with and will be improved as time permits. We hope to incorporate sound effects that cue on successful strikes and blocks and play a simple background music track at the same time. At minimum, the users will have the ability to punch and block with their character and most likely be able to move horizontally within the environment. As we near completion of these minimal criteria, we will attempt to add features that enrich the experience. These include, but are not limited to, improved environment and character art, additional combat moves (kick, duck, jump), increasing levels of AI difficulty, and progression through difficulty levels, and automatic character reactions to being struck or blocking. 
 
