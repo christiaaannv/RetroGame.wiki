@@ -45,9 +45,8 @@ Game:
                                    /     \
            LOGIC                                            GRAPHICS 
              |                                                 |                                                     
-     Basic Gameplay Loop                 Basic Art (background, fighter, menu, health bar)
-    (Draw, Input, Update)                                      |
-              |                                                |
+     Basic Gameplay Loop                 Basic Art (background, fighter, menu, health bar,
+    (Draw, Input, Update)                         fighting stance graphics, etc)       
               |                                                |
  Character movement functionality             connecting fighter graphics with logic
       (punches, kicks)                    (input for punch initiates graphic sequence)      
